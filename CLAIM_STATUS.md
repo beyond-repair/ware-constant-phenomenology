@@ -7,6 +7,7 @@
 **Addendum:** 2026-09-23 constant-W action freeze (D11–D13; does not raise claim level)  
 **Addendum:** 2026-10-01 pinch-family falsification (does not raise claim level)
 **Addendum:** 2026-10-02 committed-table recompute prints median χ²_red = 9.098 (does not raise claim level)
+**Last Verified:** 2026-12-04 (Sweep-2026-12-04 random selection; RESEARCH reconfirmed; no claim elevation)
 
 | Field | Value |
 |--------|--------|
